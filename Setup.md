@@ -9,7 +9,7 @@ For Easy speed2 install onto raspbian RPI.
 From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.
 Then select ssh(Putty) window, mouse right click, paste. The command should download and execute the github install.sh script for speed2 object(vehicle) speed tracker.
 
-or
+#### or
 
 From logged in RPI SSH session or console terminal perform the following.
 
