@@ -4,7 +4,9 @@ From an ssh console or windows gui desktop terminal session run the following co
 
     ./speed2.py
 
-I you want to view the opencv windows from gui desktop edit config.py setting below.
+Note A default images folder will be created to store jpg speed photos. There is an image_path variable in the config.py file. Use nano editor to change path and/or other variables in config.py file as desired.
+
+If you want to view the opencv windows from gui desktop edit config.py setting below.
 
     gui_window_on = True
 
