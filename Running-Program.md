@@ -1,4 +1,4 @@
-### Running Speed2
+### Run Speed2 in Foreground
 
 From an ssh console or windows gui desktop terminal session run the following command
 
@@ -14,7 +14,7 @@ To run speed2.py in background or on boot from /etc/rc.local then
 
     ./speed2.sh
 
-### Run speed2 on Boot 
+### Run speed2 on Boot
 
 Edit the /etc/rc.local file using nano editor per command below
 
