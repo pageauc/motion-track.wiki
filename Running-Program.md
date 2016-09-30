@@ -50,4 +50,5 @@ also on raspberry pi 3's activate opengl support using
    sudo raspi-config,
 
 From 9 Advanced Options select AA GL Driver then enable driver and reboot
+after reboot retest.
 
