@@ -9,11 +9,11 @@ Then select ssh(Putty) window, mouse right click, paste. The command should down
 
 ### Links
 
-speed-track [YouTube video here](https://youtu.be/eRi50BbJUro)
-speed2 [RPI forum post here](https://www.raspberrypi.org/forums/viewtopic.php?p=1004150#p1004150)
-motion-track [YouTube video here using RPI B2](https://youtu.be/09JS7twPBsQ)
-[YouTube Channel here](https://www.youtube.com/user/pageaucp)
-[GitHub Repo here](https://github.com/pageauc)
+speed-track [YouTube video here](https://youtu.be/eRi50BbJUro)  
+speed2 [RPI forum post here](https://www.raspberrypi.org/forums/viewtopic.php?p=1004150#p1004150)  
+motion-track [YouTube video here using RPI B2](https://youtu.be/09JS7twPBsQ)  
+[YouTube Channel here](https://www.youtube.com/user/pageaucp)  
+[GitHub Repo here](https://github.com/pageauc)  
 
 ### Release History
 
