@@ -1,6 +1,6 @@
 ### A Raspberry Pi Object (Vehicle) Speed Camera
 
-For Easy speed2 install onto raspbian RPI.
+Easy speed2 install onto raspbian RPI.
 
     curl -L https://raw.github.com/pageauc/motion-track/master/speed-track-2/install.sh | bash
 
