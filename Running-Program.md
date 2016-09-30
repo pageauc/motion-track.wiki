@@ -4,6 +4,10 @@ From an ssh console or windows gui desktop terminal session run the following co
 
     ./speed2.py
 
+I you want to view the opencv windows from gui desktop edit config.py setting below
+
+    gui_window_on = True
+
 ### Run speed2 in background  
 To run speed2 as a background task you need to turn off the opencv gui window
 setting.  Edit the config.py file using nano editor and set
