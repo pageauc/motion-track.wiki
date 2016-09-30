@@ -1,4 +1,4 @@
-### Run Speed2 in Foreground
+### Run speed2 in Foreground
 
 From an ssh console or windows gui desktop terminal session run the following command
 
