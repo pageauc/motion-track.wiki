@@ -4,7 +4,7 @@ From an ssh console or windows gui desktop terminal session run the following co
 
     ./speed2.py
 
-#### Run speed2 in background  
+### Run speed2 in background  
 To run speed2 as a background task you need to turn off the opencv gui window
 setting.  Edit the config.py file using nano editor and set
 
@@ -14,7 +14,7 @@ To run speed2.py in background or on boot from /etc/rc.local then
 
     ./speed2.sh
 
-#### or 
+### Run speed2 on Boot 
 
 Edit the /etc/rc.local file using nano editor per command below
 
@@ -26,6 +26,8 @@ Then add line below before the exit line then ctrl-x y to save and reboot to tes
     exit 0 
 
 Note you may need to change the sleep delay time if rc.local does not run script successfully at boot, since services may need more time to start.
+
+### Run with Python3
 
 To Run using python3 perform the following (Note you must have opencv for python3 already installed) NOTE: operation under python3 is not very good compared to python2 IMO. I recommend you run under python2
 
