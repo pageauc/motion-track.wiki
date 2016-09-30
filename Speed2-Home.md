@@ -1,4 +1,4 @@
-### A Raspberry Pi Object Speed Camera
+### A Raspberry Pi Object (Vehicle) Speed Camera
 
 For Easy speed2 install onto raspbian RPI.
 
