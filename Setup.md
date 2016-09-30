@@ -17,7 +17,8 @@ From logged in RPI SSH session or console terminal perform the following.
     chmod +x install.sh
     ./install.sh
     ./speed2.py
-    Run install.sh again to upgrade to latest version of speed2 code.
+
+Run install.sh again to upgrade to latest version of speed2 code.  
 
 IMPORTANT - Review settings in config.py file and edit variables with nano as required. You will need to perform a calibration to set the correct value for IMG_VIEW_FT variable based on the distance from camera to objects being measured for speed.
 See video and Readme.md for more details.
